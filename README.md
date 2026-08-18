@@ -72,11 +72,9 @@ https://trello.com/1/authorize?expiration=never&name=AppDio&scope=read,write&res
 ### 3.2 Parâmetros Explicados
 | Parâmetro | Valor | Descrição |
 | --------- | ----------- | -------------------- |
-| `expiration` |	`never` | Token não expira 
-Opções: 1hour, 1day, 30days, never |
+| `expiration` |	`never` | Token não expira, Opções: 1hour, 1day, 30days, never |
 | `name` | `FluxoPY` | Nome do aplicativo (use o mesmo do Passo 1) |
-| `scope` | `read,write` | Permissões solicitadas 
-Opções: `read`, `write`, `account` |
+| `scope` | `read,write` | Permissões solicitadas, Opções: `read`, `write`, `account` |
 | `response_type` | `token` | Tipo de resposta (sempre token) |
 | `key` | `SUA_API_KEY` | Sua API Key obtida no Passo 2 |
 ### 3.3 Exemplo de URL Completa
