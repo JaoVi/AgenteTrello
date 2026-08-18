@@ -31,6 +31,7 @@ E instale com:
 Na tela "Novo aplicativo", preencha os seguintes campos:
 
 | Campo	| Valor Exemplo |	Descrição |
+| ------------- | ------------- | | ----------------------- |
 | Nome do aplicativo | `Fluxopy` ou `Meu App Python`	| Nome que identificará seu aplicativo |
 | Área de trabalho | Selecione seu workspace	| Workspace onde o app será gerenciado |
 | Email |	`meu@mail.com` | Email para contato sobre o aplicativo |
