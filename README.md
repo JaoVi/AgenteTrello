@@ -60,27 +60,30 @@ Copie e guarde essa chave em um local seguro
 
 Formato da API Key:
 
-abc123def456ghi789jkl012mno345pqr678
+`abc123def456ghi789jkl012mno345pqr678`
 Passo 3: Gerar o Token de Autorização
 3.1 Construir a URL de Autorização
 Agora você precisa gerar um token de acesso para fazer requisições em nome do usuário.
 
 Use a seguinte URL, substituindo SUA_API_KEY_AQUI pela sua API Key:
-
+```
 https://trello.com/1/authorize?expiration=never&name=AppDio&scope=read,write&response_type=token&key=SUA_API_KEY_AQUI
+```
 ### 3.2 Parâmetros Explicados
-Parâmetro	Valor	Descrição
-expiration	never	Token não expira
-Opções: 1hour, 1day, 30days, never
-name	AppDio	Nome do aplicativo (use o mesmo do Passo 1)
-scope	read,write	Permissões solicitadas
-Opções: read, write, account
-response_type	token	Tipo de resposta (sempre token)
-key	SUA_API_KEY	Sua API Key obtida no Passo 2
+| Parâmetro | Valor | Descrição |
+| --------- | ----------- | -------------------- |
+| `expiration` |	`never` | Token não expira 
+Opções: 1hour, 1day, 30days, never |
+| `name` | `FluxoPY` | Nome do aplicativo (use o mesmo do Passo 1) |
+| `scope` | `read,write` | Permissões solicitadas 
+Opções: `read`, `write`, `account` |
+| `response_type` | `token` | Tipo de resposta (sempre token) |
+| `key` | `SUA_API_KEY` | Sua API Key obtida no Passo 2 |
 ### 3.3 Exemplo de URL Completa
-Se sua API Key for abc123def456ghi789, a URL ficaria:
+Se sua API Key for `abc123def456ghi789`, a URL ficaria:
 
 https://trello.com/1/authorize?expiration=never&name=AppDio&scope=read,write&response_type=token&key=abc123def456ghi789
+
 ### 3.4 Escopos de Permissão Disponíveis
 Escopo	Descrição
 read	Permite ler informações de boards, cards, listas, etc.
@@ -114,7 +117,7 @@ Após autorizar, o Trello exibirá seu Token de Acesso em texto simples na pági
 
 O token será uma string alfanumérica longa, similar a:
 
-a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2
+`a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6a7b8c9d0e1f2`
 ### 5.2 Guardar com Segurança
 > ⚠️ CRÍTICO: Copie e guarde esse token imediatamente!
 
